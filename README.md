@@ -23,12 +23,8 @@ You need:
 - Resident Evil Requiem and Resident Evil 4 (2023) on Steam
 - [REFramework](https://github.com/praydog/REFramework-nightly/releases)
 
-Single player only.
-
 ## Credits
 
 - praydog for [REFramework](https://github.com/praydog/REFramework)
 - kagenocookie for [RE-Engine-Lib](https://github.com/kagenocookie/RE-Engine-Lib) (MIT)
 - The [egui](https://github.com/emilk/egui) authors
-
-Built with Claude Code (Anthropic). Not affiliated with or endorsed by Capcom.
