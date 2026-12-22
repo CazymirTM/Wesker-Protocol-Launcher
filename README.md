@@ -6,14 +6,20 @@ It uses Wesker's own moves from Resident Evil 4 (2023) Mercenaries, put on Leon'
 
 ![The Wesker Protocol Launcher](images/launcher.png)
 
-**[Download the launcher](https://github.com/CazymirTM/Wesker-Protocol-Launcher/releases/latest)** (current version: launcher 1.1.2 with Wesker Powers 1.3.3)
+**[Download the launcher](https://github.com/CazymirTM/Wesker-Protocol-Launcher/releases/latest)** (current version: launcher 1.2.0 with Wesker Powers 1.3.3)
 
-## New in 1.3.3
+## What's new
+
+**Launcher 1.2.0** has a Changelog page: what changed in every version of the launcher and the mod, back to the first release. The same list is in [CHANGELOG.md](CHANGELOG.md).
+
+![The launcher's Changelog page](images/changelog.png)
+
+**Wesker Powers 1.3.3:**
 
 - **Fixed:** with a two-handed gun (rifle, machine gun, shotgun), a move started while walking or running kept Leon's left hand stuck to the gun. His hands are now free for the whole move.
 - **Changed:** Leon's weapons are hidden while a move plays and reappear as he settles back into his stance. Ammo, reloading and weapon switching work as before.
 
-**Updating:** let the launcher update itself (or download it again), then press **Update and rebuild** once.
+**Updating:** let the launcher update itself (or download it again). If it then says **Update and rebuild**, press that once. If you already have Wesker Powers 1.3.3, there is nothing to rebuild.
 
 ## What it does
 
