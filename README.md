@@ -6,6 +6,15 @@ It uses Wesker's own moves from Resident Evil 4 (2023) Mercenaries, put on Leon'
 
 ![The Wesker Protocol Launcher](images/launcher.png)
 
+**[Download the launcher](https://github.com/CazymirTM/Wesker-Protocol-Launcher/releases/latest)** (current version: launcher 1.1.2 with Wesker Powers 1.3.3)
+
+## New in 1.3.3
+
+- **Fixed:** with a two-handed gun (rifle, machine gun, shotgun), a move started while walking or running kept Leon's left hand stuck to the gun. His hands are now free for the whole move.
+- **Changed:** Leon's weapons are hidden while a move plays and reappear as he settles back into his stance. Ammo, reloading and weapon switching work as before.
+
+**Updating:** let the launcher update itself (or download it again), then press **Update and rebuild** once.
+
 ## What it does
 
 - **Dodges:** Krauser's lunge dashes, Wesker's side steps, back hop, backflips and blur back, plus a Matrix lean, a duck under, a spin out, a low split and a bullet dodge
@@ -13,15 +22,20 @@ It uses Wesker's own moves from Resident Evil 4 (2023) Mercenaries, put on Leon'
 - **Counters:** catch a hit in the counter stance and answer with a shoulder slam, palm strike, jump kick, parry or flying kick
 - **Fatal finishers:** on a stunned enemy, Leon blinks in and lands one of Wesker's six finishers
 - **Rage Mode:** fighting fills a meter; when it's full, Leon burns for 60 s, hits harder, heals and dodges on his own
+- **Handguns and two-handed guns:** the moves work with either in hand, and Leon's weapons are put away while they play
 - **Keyboard or gamepad**, with every key and button rebindable in an in-game window (F2)
 
 ## How it installs
 
 The **Wesker Protocol Launcher** carries the whole mod. It finds both games in your Steam library, installs the mod into Requiem and builds the animations on your PC from your own copy of Resident Evil 4. **No Capcom files ship with the mod.**
 
+To install, run `WeskerProtocolLauncher.exe` from anywhere and press **Install Wesker Powers**. After that, the launcher updates itself from this page's releases, and its Settings page can verify REFramework and the mod's files.
+
 You need:
 - Resident Evil Requiem and Resident Evil 4 (2023) on Steam
 - [REFramework](https://github.com/praydog/REFramework-nightly/releases)
+
+No DLC is needed for either game.
 
 ## Credits
 
