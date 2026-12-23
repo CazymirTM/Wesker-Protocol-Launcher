@@ -6,9 +6,11 @@ It uses Wesker's own moves from Resident Evil 4 (2023) Mercenaries, put on Leon'
 
 ![The Wesker Protocol Launcher](images/launcher.png)
 
-**[Download the launcher](https://github.com/CazymirTM/Wesker-Protocol-Launcher/releases/latest)** (current version: launcher 1.4.1 with Wesker Powers 1.5.1)
+**[Download the launcher](https://github.com/CazymirTM/Wesker-Protocol-Launcher/releases/latest)** (current version: launcher 1.4.2 with Wesker Powers 1.5.2)
 
 ## What's new
+
+**Wesker Powers 1.5.2** keeps the melee string locked on to bosses, including the ones that lose no health to it (the Tyrant in the coat). It is checked on Requiem's December 23, 2026 update (build 27285300) with REFramework nightly 01481.
 
 **Wesker Powers 1.5.1** fixes the virus tentacles being invisible after starting the game.
 

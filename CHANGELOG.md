@@ -3,6 +3,14 @@
 Every release of the Wesker Protocol Launcher and of Wesker Powers, the mod it carries. The launcher shows this
 file on its Changelog page.
 
+## Launcher 1.4.2, Wesker Powers 1.5.2 (2026-12-23): The melee string stays on bosses
+### Fixed
+- The melee string let go of bosses that lose no health to it, such as the Tyrant in the coat, and Leon punched past them. The lock now stays on every boss.
+### Changed
+- Checked on Requiem's December 23, 2026 update (build 27285300) with REFramework nightly 01481. The update itself needed no changes.
+- Verify REFramework now names nightly 01481 as the build Wesker Powers was tested with.
+- The animations are the same. After updating, press Update and rebuild once.
+
 ## Launcher 1.4.1, Wesker Powers 1.5.1 (2026-12-23): The tentacles show again
 ### Fixed
 - After starting the game, the virus tentacles were invisible for the whole session, although the grab itself worked.
