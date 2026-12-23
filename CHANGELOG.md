@@ -3,6 +3,26 @@
 Every release of the Wesker Protocol Launcher and of Wesker Powers, the mod it carries. The launcher shows this
 file on its Changelog page.
 
+## Launcher 1.4.0, Wesker Powers 1.5.0 (2026-12-23): Four tentacles, bosses too
+### New
+- The virus tentacle is now four tentacles from Leon's left hand: one on the neck, the others round the chest, the waist and a leg.
+- Bosses can be grabbed, held, thrown, slammed and choked, the Tyrants and Victor included.
+- Choking a boss takes 20 seconds from full health. The Virus tentacle section of the F2 window has a slider for it.
+### Changed
+- Enemies the story keeps alive tear loose at 10% health instead of dying.
+- Enemies without a neck (the plant, the flesh bundle, the giant spider, Victor's last form) can't be held.
+- The animations are the same. After updating, press Update and rebuild once.
+
+## Launcher 1.3.0, Wesker Powers 1.4.0 (2026-12-23): The virus tentacle
+### New
+- Virus tentacle (H, or RB + LT on a pad): it shoots out of Leon's left hand, takes a common infected by the neck and holds it up.
+- While he holds one: H throws it, C slams it into the floor, T chokes it to death, Z lets it go. On a pad: RB with LT, X, Y or A.
+- The buttons show on screen while he holds an enemy, for keyboard or pad.
+- Reach, throw speed and choke time are in the Virus tentacle section of the F2 window.
+### Changed
+- If another enemy hits or grabs Leon while he holds one, the tentacle lets go at once.
+- After updating, press Update and rebuild once: there are six new animations.
+
 ## Launcher 1.2.0, Wesker Powers 1.3.3 (2026-12-23): Changelog in the launcher
 ### New
 - Changelog page (bottom right): what changed in every version of the launcher and the mod, back to the first release.
