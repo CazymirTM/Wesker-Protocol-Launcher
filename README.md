@@ -6,9 +6,11 @@ It uses Wesker's own moves from Resident Evil 4 (2023) Mercenaries, put on Leon'
 
 ![The Wesker Protocol Launcher](images/launcher.png)
 
-**[Download the launcher](https://github.com/CazymirTM/Wesker-Protocol-Launcher/releases/latest)** (current version: launcher 1.4.0 with Wesker Powers 1.5.0)
+**[Download the launcher](https://github.com/CazymirTM/Wesker-Protocol-Launcher/releases/latest)** (current version: launcher 1.4.1 with Wesker Powers 1.5.1)
 
 ## What's new
+
+**Wesker Powers 1.5.1** fixes the virus tentacles being invisible after starting the game.
 
 **Wesker Powers 1.5.0** adds the **virus tentacle**, four of them, and they hold bosses too: press H (RB + LT on a pad) and they shoot out of Leon's left hand, wrap an enemy's neck, chest, waist and leg, and hold it up. Then throw it across the room (H), slam it into the floor (C), choke it to death (T) or let it go (Z). If another enemy hits Leon, he drops it.
 

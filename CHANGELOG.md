@@ -3,6 +3,12 @@
 Every release of the Wesker Protocol Launcher and of Wesker Powers, the mod it carries. The launcher shows this
 file on its Changelog page.
 
+## Launcher 1.4.1, Wesker Powers 1.5.1 (2026-12-23): The tentacles show again
+### Fixed
+- After starting the game, the virus tentacles were invisible for the whole session, although the grab itself worked.
+### Changed
+- The animations are the same. After updating, press Update and rebuild once.
+
 ## Launcher 1.4.0, Wesker Powers 1.5.0 (2026-12-23): Four tentacles, bosses too
 ### New
 - The virus tentacle is now four tentacles from Leon's left hand: one on the neck, the others round the chest, the waist and a leg.
