@@ -3,6 +3,16 @@
 Every release of the Wesker Protocol Launcher and of Wesker Powers, the mod it carries. The launcher shows this
 file on its Changelog page.
 
+## Launcher 1.5.0, Wesker Powers 1.6.0 (2026-12-29): Rage Mode your way
+### New
+- Rage Mode can wait for a key when the meter is full (J, or RB + D-pad up on a pad) instead of starting by itself.
+- How long Rage Mode lasts and how long it cools down can be changed. The cooldown can be turned off.
+- Never runs out: Rage Mode stays on until you press the key again.
+- A refill key that skips the cooldown and fills the meter at once. Pick a key for it in the F2 window.
+### Changed
+- Without changes in the F2 window, Rage Mode works as before: it starts by itself, for 60 seconds, then rests for 7 minutes.
+- The animations are the same. After updating, press Update and rebuild once.
+
 ## Launcher 1.4.2, Wesker Powers 1.5.2 (2026-12-23): The melee string stays on bosses
 ### Fixed
 - The melee string let go of bosses that lose no health to it, such as the Tyrant in the coat, and Leon punched past them. The lock now stays on every boss.

@@ -6,9 +6,11 @@ It uses Wesker's own moves from Resident Evil 4 (2023) Mercenaries, put on Leon'
 
 ![The Wesker Protocol Launcher](images/launcher.png)
 
-**[Download the launcher](https://github.com/CazymirTM/Wesker-Protocol-Launcher/releases/latest)** (current version: launcher 1.4.2 with Wesker Powers 1.5.2)
+**[Download the launcher](https://github.com/CazymirTM/Wesker-Protocol-Launcher/releases/latest)** (current version: launcher 1.5.0 with Wesker Powers 1.6.0)
 
 ## What's new
+
+**Wesker Powers 1.6.0** opens up **Rage Mode**: start it yourself with a key when the meter is full, set how long it lasts and cools down, make it never run out, or bind a key that refills it at once. All in the F2 window.
 
 **Wesker Powers 1.5.2** keeps the melee string locked on to bosses, including the ones that lose no health to it (the Tyrant in the coat). It is checked on Requiem's December 23, 2026 update (build 27285300) with REFramework nightly 01481.
 
@@ -34,7 +36,7 @@ It uses Wesker's own moves from Resident Evil 4 (2023) Mercenaries, put on Leon'
 - **Counters:** catch a hit in the counter stance and answer with a shoulder slam, palm strike, jump kick, parry or flying kick
 - **Fatal finishers:** on a stunned enemy, Leon blinks in and lands one of Wesker's six finishers
 - **Virus tentacle:** four tentacles out of Leon's left hand; grab an enemy, bosses too, then throw, slam or choke it
-- **Rage Mode:** fighting fills a meter; when it's full, Leon burns for 60 s, hits harder, heals and dodges on his own
+- **Rage Mode:** fighting fills a meter; when it's full, Leon burns for 60 s, hits harder, heals and dodges on his own. Start key, duration, cooldown and an endless mode are yours to set
 - **Handguns and two-handed guns:** the moves work with either in hand, and Leon's weapons are put away while they play
 - **Keyboard or gamepad**, with every key and button rebindable in an in-game window (F2)
 
